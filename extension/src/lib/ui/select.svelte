@@ -57,7 +57,7 @@
         <svg
           viewBox="0 0 16 16"
           class="size-4 shrink-0 text-turquoise"
-          class:invisible={isSelected !== true}
+          class:invisible={!isSelected}
           aria-hidden="true"
         >
           <path
