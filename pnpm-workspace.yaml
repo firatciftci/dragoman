@@ -23,8 +23,8 @@ catalog:
   "@fontsource/ibm-plex-sans-thai": ^5.3.0
   "@fontsource/rakkas": ^5.3.0
   "@inlang/paraglide-js": ^2.26.0
-  "@sveltejs/adapter-static": ^4.0.0
-  "@sveltejs/kit": ^3.0.1
+  "@sveltejs/adapter-static": ^4.0.1
+  "@sveltejs/kit": ^3.5.3
   "@sveltejs/vite-plugin-svelte": ^7.3.1
   "@tailwindcss/vite": ^4.3.3
   "@types/node": ^24.19.2
@@ -47,6 +47,6 @@ catalog:
   three: ^0.186.1
   typescript: ^6.0.3
   vite: ^8.3.4
-  wrangler: ^4.148.0
+  wrangler: ^4.173.1
   wxt: ^0.21.4
-  zod: ^4.6.5
+  zod: ^4.6.7
