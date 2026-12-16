@@ -544,12 +544,8 @@
               () => settings?.provider ?? "none",
               (next) => {
                 if (settings == null) return;
-                settings.provider = next as ProviderId | "none";
-                if (
-                  isFirefox &&
-                  next !== "none" &&
-                  !isLocal(next as ProviderId)
-                )
+                settings.provider = next;
+                if (isFirefox && next !== "none" && !isLocal(next))
                   void browser.permissions
                     .request(consent)
                     .then((isGranted) => (isConsented = isGranted))
@@ -696,7 +692,7 @@
                 {/if}
               </div>
             {:else}
-              {const key = $derived(settings.keys[provider] ?? "") as string}
+              {const key = $derived<string>(settings.keys[provider] ?? "")}
               <ol class="grid gap-7">
                 <li>
                   {@render step(1, m.step_get_key(), key !== "")}
@@ -1051,9 +1047,7 @@
             <RadioGroup.Root
               bind:value={
                 () => settings?.character ?? "grand",
-                (next) =>
-                  settings != null &&
-                  (settings.character = next as Settings["character"])
+                (next) => settings != null && (settings.character = next)
               }
               class="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3"
             >
