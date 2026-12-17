@@ -46,7 +46,7 @@ catalog:
   tailwindcss: ^4.3.3
   three: ^0.186.1
   typescript: ^6.0.3
-  vite: ^8.3.4
+  vite: ^8.4.4
   wrangler: ^4.173.1
   wxt: ^0.21.4
   zod: ^4.6.7
